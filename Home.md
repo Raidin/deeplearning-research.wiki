@@ -7,7 +7,7 @@
 * TensorFlow Object Detection API Setting
 
 ## 2. Ubuntu Command
- * User management
- * SSH connect(with login msg)
- * File Transfer between local and remote
+* User management
+* SSH connect(with login msg)
+* File Transfer between local and remote
 
