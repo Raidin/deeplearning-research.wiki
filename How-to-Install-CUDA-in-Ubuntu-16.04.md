@@ -10,10 +10,10 @@ $ sudo apt update
 $ sudo apt -y install cuda
 
 # version info
-nvcc --version
+$ nvcc --version
 
 # GPU status
-nvidia-smi
+$ nvidia-smi
 
 # GPU device info
 $ sudo apt -y install cmake
