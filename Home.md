@@ -10,8 +10,8 @@
 * TensorFlow Object Detection API Setting
 
 ## 2. TensorFlow
- * Object Detection API
- * Remote Tensorboard Connection
+* Object Detection API
+* Remote Tensorboard Connection
 
 ## 3. Ubuntu Command
 * User management
