@@ -15,7 +15,7 @@
 ## 3. Object Detection
 * How to use TensorFlow Object Detection API
 * Remote Tensorboard Connection
-* [How to use pycocotools|How to use pycocotools]
+* [[How to use pycocotools|How to use pycocotools]]
 
 ## 4. Ubuntu Command
 * User management
