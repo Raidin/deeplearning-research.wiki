@@ -7,7 +7,6 @@
   * [[Install Python|Install Python]]
   * [[virtualenv setting|Virtualenv Setting]]
   * [[Jupyter setting|Jupyter Setting]]
-* TensorFlow Object Detection API Setting
 
 ## 2. TensorFlow
 * Todo
