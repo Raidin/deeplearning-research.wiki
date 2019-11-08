@@ -10,11 +10,14 @@
 * TensorFlow Object Detection API Setting
 
 ## 2. TensorFlow
-* Object Detection API
-* Remote Tensorboard Connection
+* Todo
 
-## 3. Ubuntu Command
+## 3. Object Detection
+* How to use TensorFlow Object Detection API
+* Remote Tensorboard Connection
+* How to use pycocotools
+
+## 4. Ubuntu Command
 * User management
 * SSH connect(with login msg)
 * File Transfer between local and remote
-
