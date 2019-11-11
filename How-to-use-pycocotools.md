@@ -1,4 +1,4 @@
-* pycocotools 사용방법
+* pycocotools setting
   * python library 설치
   ```shell
   $ git clone https://github.com/cocodataset/cocoapi.git
