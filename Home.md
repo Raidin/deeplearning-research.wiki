@@ -18,11 +18,11 @@
 * [[How to use pycocotools|How to use pycocotools]]
 * [[Evaluation Metric|Evaluation Metric]]
 
-## 2. TensorFlow
+## 4. TensorFlow
 * How to Install?
 * Remote tensorboard connection
 
-## 4. Ubuntu Command
+## 5. Ubuntu Command
 * User management
 * SSH connect(with login msg)
 * File Transfer between local and remote
