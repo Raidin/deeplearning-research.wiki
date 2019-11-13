@@ -26,3 +26,6 @@
 * User management
 * SSH connect(with login msg)
 * File Transfer between local and remote
+
+## 6. ETC
+* To do
