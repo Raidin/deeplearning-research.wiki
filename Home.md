@@ -8,14 +8,19 @@
   * [[virtualenv setting|Virtualenv Setting]]
   * [[Jupyter setting|Jupyter Setting]]
 
-## 2. TensorFlow
-* Todo
+## 2. DeepLearning Basic
+* Back Propagation
+* Activation Function
+* Gradient Descent
 
 ## 3. Object Detection
 * How to use TensorFlow Object Detection API
-* Remote Tensorboard Connection
 * [[How to use pycocotools|How to use pycocotools]]
 * [[Evaluation Metric|Evaluation Metric]]
+
+## 2. TensorFlow
+* How to Install?
+* Remote tensorboard connection
 
 ## 4. Ubuntu Command
 * User management
