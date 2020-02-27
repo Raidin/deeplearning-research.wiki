@@ -28,4 +28,4 @@
 * File Transfer between local and remote
 
 ## 6. ETC
-* To do
+* [[How to use matplotlib]]
